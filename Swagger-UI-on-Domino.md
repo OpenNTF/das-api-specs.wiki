@@ -139,4 +139,5 @@ calendar API, here are some other things to try:
   it might make sense to load a DAS API specification by default.  To customize
   Swagger UI, simply edit **index.html** and look for Javascript code that 
   constructs a new `SwaggerUI` object.  You can find customization instructions
-  here: `https://github.com/swagger-api/swagger-ui`.
+  at the [Swagger UI repository](https://github.com/swagger-api/swagger-ui)
+  on GitHub.
