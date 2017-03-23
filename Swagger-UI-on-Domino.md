@@ -24,9 +24,9 @@ API requests simply by defining parameters and clicking **Try it out!**.
 
 ## Deploying Swagger UI to Domino
 
-**Warning:** These steps were originally tested with Swagger UI version 2.2.10.  On 19 March,
-2017 the Swagger UI team released version 3.0.2.  If you have trouble with the latest version
-of Swagger UI, consider deploying the last distribution from the 2.x branch.
+> **Warning:** These steps were originally tested with Swagger UI version 2.2.10.  On 19 March,
+> 2017 the Swagger UI team released version 3.0.2.  If you have trouble with the latest version
+> of Swagger UI, consider deploying the last distribution from the 2.x branch.
 
 Swagger UI is a dependency-free collection of HTML, Javascript and CSS files.  To deploy
 it to Domino, follow these simple steps:
