@@ -25,8 +25,8 @@ API requests simply by defining parameters and clicking **Try it out!**.
 ## Deploying Swagger UI to Domino
 
 > **Warning:** These steps were originally tested with Swagger UI version 2.2.10.  On 19 March,
-> 2017 the Swagger UI team released version 3.0.2.  If you have trouble with the latest version
-> of Swagger UI, consider deploying the last distribution from the 2.x branch.
+> 2017 the Swagger UI team released version 3.0.2.  Since the latest version may have unresolved
+> defects, be sure to deploy the last distribution from *the 2.x branch*.
 
 Swagger UI is a dependency-free collection of HTML, Javascript and CSS files.  To deploy
 it to Domino, follow these simple steps:
@@ -35,11 +35,11 @@ it to Domino, follow these simple steps:
   If you want to use Swagger UI with the calendar API, confirm your Domino
   server has at least one user mail file deployed.
 
-- In your favorite browser, go to the Swagger UI repository:   
-  `https://github.com/swagger-api/swagger-ui`
+- Open [the 2.x branch](https://github.com/swagger-api/swagger-ui/tree/2.x) of the 
+  Swagger UI repository.
 
-- Click **Clone or download** to copy the repository to your local
-  file system.
+- Click **Clone or download**. Then select **Download ZIP** to copy the repository 
+  to your local file system.
 
 - Locate your Domino data directory.  In this article, we'll refer
   to this directory as **/{dominodata}**, but be sure to substitute
@@ -68,7 +68,7 @@ swagger-ui.min.js
 
 ## Using Swagger UI on Domino
 
-Once Swagger UI is deployed, load the following URL in a browser:
+Once Swagger UI is deployed, load the following URL in your browser:
 
 `http://yourserver.yourorg.com/swagger-ui/index.html`
 
