@@ -8,10 +8,10 @@ options.
 ## Generate client code with the Swagger Editor
 
 The easiest way to generate client code is to use the
-[online Swagger Editor](http://editor.swagger.io).  Start by loading
+[online Swagger Editor](http://editor2.swagger.io).  Start by loading
 this URL in a browser:
 
-`http://editor.swagger.io`
+`http://editor2.swagger.io`
 
 Next, choose the Import URL command from the Swagger Editor's File menu.
 
